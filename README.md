@@ -16,15 +16,12 @@
 
 - 💻 &nbsp; I love architecting scalable backend systems and exploring distributed architectures.
 - 📰 &nbsp; Reading tech blogs on system design, microservices, and DevOps.
-- 🍕 &nbsp; Travelling, meetups & tech events.
+- 🧩 &nbsp; I enjoy solving complex architectural problems and optimizing system performance.
 - 🚀 &nbsp; Currently deepening my expertise in Cloud Native technologies and System Design.
 - :computer: &nbsp; Most favourite code line `logger.info("System Ready");`
 - 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/farhan-nahid).
 - 👾 &nbsp; Fun Fact: I once spent hours debugging an issue that turned out to be a missing environment variable! 😹
 - 📝 &nbsp; Checkout my [Resume](https://drive.google.com/file/d/1dnfwZ70W0fM16pUAoUORwj1IW1uszHoV/view).
-
-
-[Facebook](https://www.facebook.com/farhan.nahidahmed/) |  [Instagram](https://www.instagram.com/farhan__nahid/) |  [Linkedin](https://www.linkedin.com/in/farhan-nahid/) 
 
 ---
 
@@ -81,6 +78,8 @@
 #### DevOps & Infrastructure
 ![Docker](https://img.shields.io/badge/-Docker-000000?style=flat&logo=docker)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-000000?style=flat&logo=kubernetes)
+![Coolify](https://img.shields.io/badge/-Coolify-000000?style=flat&logo=coolify)
+![VPS](https://img.shields.io/badge/-VPS-000000?style=flat&logo=linux)
 ![NGINX](https://img.shields.io/badge/-NGINX-000000?style=flat&logo=nginx)
 ![Pm2](https://img.shields.io/badge/-Pm2-000000?style=flat&logo=Pm2)
 ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-000000?style=flat&logo=RabbitMQ)
@@ -119,7 +118,7 @@ const farhan = {
     databases: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "SQLite"],
     caching: ["Redis"],
     messageQueue: ["RabbitMQ", "Kafka"],
-    devOps: ["Docker", "Kubernetes", "CI/CD", "Terraform", "Nginx"],
+    devOps: ["Docker", "Kubernetes", "Coolify", "VPS", "CI/CD", "Terraform", "Nginx"],
     testing: ["Vitest", "Supertest"],
     frontEnd: ["ReactJS", "Next.js", "Tailwind CSS", "ShadcnUI"],
     cloud: ["DigitalOcean", "Firebase", "AWS Rekognition", "AWS Face Liveness", "AWS S3", "DigitalOcean Spaces"],
@@ -189,7 +188,7 @@ const farhan = {
   <a href="https://www.facebook.com/farhan.nahidahmed/"><img src="https://img.shields.io/badge/-Facebook-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook"></a>
   <a href="https://www.instagram.com/farhan__nahid/"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://twitter.com/farhan__nahid"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white" alt="Twitter"></a>
-  <a href="https://www.farhan-nahid.web.app"><img src="https://img.shields.io/badge/-Website-4285F4?style=flat&logo=google-chrome&logoColor=white" alt="Website"></a>
+  <a href="https://farhan-nahid.web.app"><img src="https://img.shields.io/badge/-Website-4285F4?style=flat&logo=google-chrome&logoColor=white" alt="Website"></a>
   <a href="mailto:nahidfarhan@outlook.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://farhan-nahid.medium.com/"><img src="https://img.shields.io/badge/-Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
