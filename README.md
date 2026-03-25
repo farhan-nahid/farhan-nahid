@@ -6,7 +6,7 @@
 
 ### Glad to see you here! :octocat:
 
-> I'm a **Backend Focused Full Stack Developer**. An enthusiast of technology who excels in architecting scalable server-side systems and solving complex backend challenges. I specialize in building robust APIs, managing distributed systems, and optimizing database performance. Based in Dhaka, Bangladesh, I'm currently pursuing Computer Science and Engineering at Northern University, Bangladesh. I'm passionate about sharing knowledge within the tech community and exploring the latest in cloud infrastructure and system design.
+> I'm a **Backend Focused Full Stack Developer**. An enthusiast of technology who excels in architecting scalable server-side systems and solving complex backend challenges. I specialize in building robust APIs, managing distributed systems, and optimizing database performance. I mostly work with **Node.js**, **Python**, and **SQL/NoSQL** databases, leveraging **AWS** and **Docker** for deployment. I thrive on turning complex business requirements into elegant, high-performance technical solutions and I'm always looking for opportunities to contribute to open-source projects.
 
 ---
 
@@ -15,8 +15,13 @@
 <img align="right" height="250" width="400" alt="Farhan Ahmed Nahid" src="https://raw.githubusercontent.com/farhan-nahid/farhan-nahid/main/farhan-nahid.gif" />
 
 - 💻 &nbsp; I love architecting scalable backend systems and exploring distributed architectures.
-- 📰 &nbsp; Reading tech blogs on system design, microservices, and DevOps.
 - 🧩 &nbsp; I enjoy solving complex architectural problems and optimizing system performance.
+- 🏗️ &nbsp; Deeply interested in Event-Driven Architecture and Microservices.
+- 🤖 &nbsp; Exploring the intersection of Backend engineering and AI/ML.
+- 📰 &nbsp; Reading tech blogs on system design, microservices, and DevOps.
+<!-- - 🤝 &nbsp; I love sharing knowledge and helping other developers grow.
+- 🎓 &nbsp; Currently on a journey to become an AWS Certified Solutions Architect. -->
+- 🦀 &nbsp; Exploring **Go** for high-performance system programming.
 - 🚀 &nbsp; Currently deepening my expertise in Cloud Native technologies and System Design.
 - :computer: &nbsp; Most favourite code line `logger.info("System Ready");`
 - 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/farhan-nahid).
@@ -192,3 +197,204 @@ const farhan = {
   <a href="mailto:nahidfarhan@outlook.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://farhan-nahid.medium.com/"><img src="https://img.shields.io/badge/-Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--
+
+experience: [
+  {
+    role: "Junior Software Engineer",
+    company: "Evident BD LTD",
+    duration: "March 2022 - July 2023",
+    description: "As a Junior Software Engineer, I contributed to building and maintaining frontend applications using React. My main focus was on developing user interfaces, ensuring responsiveness, and integrating both third-party and backend APIs to enhance application functionality. I worked closely with senior developers to implement server-side rendering (SSR) and static site generation (SSG) using Next.js, improving app performance and SEO. I also gained exposure to version control systems like Git and participated in team collaboration through Agile methodologies."
+  },
+  {
+    role: "Software Engineer",
+    company: "Evident BD LTD",
+    duration: "August 2023 - December 2024",
+    description: "In my role as a Software Engineer, I took ownership of complex frontend tasks and contributed to the overall project design and architecture. I utilized ReactJS, Redux, and Next.js to build scalable and performant user interfaces, ensuring that applications were responsive across various devices. I was responsible for optimizing code, improving performance, and leading efforts to implement best practices for frontend development. Additionally, I worked on UI/UX improvements, integrating feedback from designers and end-users, and mentored junior developers by conducting code reviews and pair programming sessions."
+  },
+  {
+    role: "Full Stack Developer",
+    company: "Evident BD LTD",
+    duration: "January 2025 - Present",
+    description: "As a Full Stack Developer, I am responsible for both frontend and backend development. On the frontend, I continue to build dynamic user interfaces using Next.js, integrating them with backend APIs for seamless functionality. On the backend, I work with Node.js, ExpressJS and Hono to design RESTful APIs and integrate them with PostgreSQL and MongoDB databases for efficient data storage and retrieval. I also implement authentication and authorization features, manage deployment pipelines, and collaborate closely with DevOps for continuous integration and delivery (CI/CD). My role has expanded to include cloud-based solutions and microservices architecture, enabling scalable, maintainable, and high-performance applications."
+}
+],
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=farhan-nahid&langs_count=10&w_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&exclude_repo=volunteer-network-client,web-portfolio,personal-website,simple-portfolio,panda-commerce,hot-gadgets,penguin-fashion,1st-psd-to-html,blueeasy,Web-1st,javaScript-Problem,pioneer-bank,cart,Calculator,Advance-JavaScript,ES6,movie-bank,movie-bank,hard-rock,flight-booking,salary-app-master,fancy-slider,personal-website-,pin-matcher,first-react,Modern-JavaScript-Syntaxes,node-js-setup,ema-john-client,react-editor-setup,user-information,country-react,ema-john-simple,dream-twenty,super-hero,friends-react,react-country,social-buddy,movie-bank-react,english-premier-league,auth-practice,auth-recap,burj-al-arab-client,firebase-authentication" alt="Farhan Ahmed Nahid's stats"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<p align="center"><img alt="GIF" src="https://cdn.dribbble.com/users/2344801/screenshots/4774578/alphatestersanimation2.gif?raw=true" width="80%" height="auto"/></p>
+
+<code><a href="https://stackoverflow.com/users/10423770/nahid-ahmed"><img src="https://camo.githubusercontent.com/6c16966ca2fde7c772c57526ea15bbd09f3ba71c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d537461636b2532304f766572666c6f772d3232323232323f7374796c653d666c61742d737175617265266c6f676f3d737461636b2d6f766572666c6f77266c6f676f436f6c6f723d7768697465266c696e6b3d68747470733a2f2f737461636b6f766572666c6f772e636f6d2f75736572732f373933383437312f72696661742d683f7461623d70726f66696c65" alt="Stack overflow Farhan Ahmed Nahid"></a></code>
+---
+
+> Hey there, I'm Farhan Ahmed Nahid <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="20"/>. I'm a `Front-End Web Developer`. An enthusiast of technology always enjoys coding, likes to solve programming problems. I am interested in thinking/developing web-related modules or functionality and always try to find new ideas. My most used line is `console.log()`. I always liked to use `Modern Technology` & explore new technology. In free time, I play video games & scrolling Facebook.
+
+---
+
+### 🏆 Find me
+  
+  [![Facebook Follow](https://img.shields.io/badge/%20-Follow-black?color=14171A&labelColor=1976d2&logo=facebook&logoColor=ffffff)](https://www.facebook.com/dev.farhanNahid/)
+  [![LinkedIn Connect](https://img.shields.io/badge/%20-Connect-black?color=14171A&labelColor=212121&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/farhan-nahid/)
+  [![Medium Follow](https://img.shields.io/badge/%20-Follow-black?color=14171A&labelColor=1976d2&logo=medium&logoColor=ffffff)](https://farhan-nahid.medium.com/) 
+   <img src="https://komarev.com/ghpvc/?username=farhan-nahid&label=Profile%20views&color=0e75b6&style=flat" alt="farhan-nahid" />
+  
+###
+  
+ <img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="230">
+ 
+ ---
+ 
+### 📝 Something about me
+
+* 🌱 I’m currently learning JavaScript🤔
+* 🎓 I'm a Computer Science student💻
+* 🥅 2021 Goals: JavaScript Basic & React⚡
+* 😄 I want to learn everything 🤣
+* 🕹 Fun Fact: I love video games so much🎮
+* 🌐 You can see some of my projects on [My Portfolio](https://farhan-nahid.web.app/)
+* 💻 You can see my resume on [My Resume](https://drive.google.com/file/d/1dnfwZ70W0fM16pUAoUORwj1IW1uszHoV/view)
+
+----
+
+### 🌟 Github Stats
+
+[![Farhan's GitHub stats](https://github-readme-stats.vercel.app/api/?username=farhan-nahid&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)](#)
+
+[![Farhan's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=farhan-nahid&layout=compact&langs_count=10&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)](#)
+
+[![Farhan's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?farhan-nahid&layout=compact&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515)](#)
+
+[![Farhan's GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=farhan-nahid&theme=highcontrast)](#)
+
+[![Farhan's profile trophy](https://github-profile-trophy.vercel.app/?username=farhan-nahid&theme=darkhub)](#)
+
+---
+
+
+### Acchivments 😎😜
+
+ <p>
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20"> 
+  <img height="550" width="550" src="https://i.ibb.co/RcCBqSL/black-belt.jpg" alt="black-belt" border="0">
+  <img height="550" width="550" src="https://i.ibb.co/PDcNRHZ/certificate.png" alt="certificate" border="0">
+   <a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
+   <a href="https://github.com/farhan-nahid">
+    <img alt="followers" title=" Github" src="https://img.shields.io/github/followers/farhan-nahid?color=236ad3&style=for-the-badge&logo=github&label=Follow"/>
+    </a>
+ </p> 
+
+-->
